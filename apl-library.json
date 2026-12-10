@@ -3,7 +3,7 @@
  "package": "siegeapi",
  "version": "1.0.0",
  "title": "مكتبة siegeapi للغة APL",
- "description": "مكتبة siegeapi للغة APL. كلمات عربية للغة APL تلف حزمة siegeapi.",
+ "description": "جلب إحصاءات لاعبي Siege بأسماء عربية: الحسابات والرتب.",
  "entry": "siegeapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
